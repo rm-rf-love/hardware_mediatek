@@ -5,7 +5,6 @@
 hidl_interface {
     name: "vendor.mediatek.hardware.mtkradioex@2.0",
     root: "vendor.mediatek.hardware",
-    system_ext_specific: true,
     srcs: [
         "types.hal",
         "IAssistRadioResponse.hal",
